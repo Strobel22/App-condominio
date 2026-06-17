@@ -1,4 +1,4 @@
-package com.example.appcondominio
+package com.example.analista
 
 import android.content.Intent
 import android.os.Bundle
@@ -11,7 +11,7 @@ import com.example.analista.BoletoActivity
 import com.example.analista.R
 import com.example.analista.ReservaActivity
 
-class PainelActivity2 : AppCompatActivity() {
+class PainelActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()

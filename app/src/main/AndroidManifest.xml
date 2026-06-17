@@ -18,7 +18,7 @@
             android:name=".BoletoActivity"
             android:exported="false" />
         <activity
-            android:name=".PainelActivity2"
+            android:name=".PainelActivity"
             android:exported="false" />
         <activity
             android:name=".MainActivity"

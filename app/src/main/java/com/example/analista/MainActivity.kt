@@ -6,7 +6,7 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import com.example.appcondominio.PainelActivity2
+import com.example.analista.PainelActivity
 
 class MainActivity : AppCompatActivity() {
 
@@ -35,7 +35,7 @@ class MainActivity : AppCompatActivity() {
                 else -> {
                     Toast.makeText(this, "Login realizado!", Toast.LENGTH_SHORT).show()
 
-                    val x = Intent(this, PainelActivity2::class.java)
+                    val x = Intent(this, PainelActivity::class.java)
                     startActivity(x)
                 }
             }
